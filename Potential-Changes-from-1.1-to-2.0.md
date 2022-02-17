@@ -6,3 +6,10 @@ See [issue #40](https://github.com/FDSN/StationXML/issues/40)
 2. Require timezone to be present and set to 'Z' in ISO times. 
 See [pull request #12](https://github.com/FDSN/StationXML/pull/12) 
 and [issue #105](https://github.com/FDSN/StationXML/issues/105)
+
+3. Remove `<Type>` element within Channel. 
+See [issue #44](https://github.com/FDSN/StationXML/issues/44) 
+
+4. Use `Source` or `Sender` but not both. 
+See [issue #134](https://github.com/FDSN/StationXML/issues/134)
+
